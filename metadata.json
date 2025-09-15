@@ -1,0 +1,5 @@
+{
+  "name": "AI Önéletrajz Készítő by ByteWolf",
+  "description": "Egy intelligens önéletrajz készítő alkalmazás a ByteWolf Software studiótól, amely a Gemini AI segítségével segít professzionális és hatásos önéletrajzot készíteni percek alatt. Töltsd ki az adataidat, és hagyd, hogy az AI finomítsa a tartalmat.",
+  "requestFramePermissions": []
+}
